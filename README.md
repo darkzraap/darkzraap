@@ -16,23 +16,23 @@ I work end to end: database design, Laravel APIs, React/Blade frontends, a Flutt
 and Google Apps Script / Python automation that removes manual Excel work.
 
 - 🏢 Shipping production apps used daily by sales, site managers, and admin teams
-- 🌱 Currently leveling up in **React** and **computer vision (YOLO)**
+- 🌱 Currently leveling up in **React**
 - 👯 Open to **fullstack / backend developer** roles and collaboration on web projects
 - 📫 Reach me at **ariaryaputra5@gmail.com**
 
 ---
 
-### `>_ WORK.PROJECTS` <sub>🔒 company code, private repositories</sub>
+### `>_ WORK.PROJECTS` <sub>🔒 private repositories</sub>
 
 | Project | What it does | Stack |
 |---|---|---|
-| **STARLITE: Sales Attendance & GPS Tracking** | Selfie + GPS clock-in/out, live route tracking on a map, leave approvals, payroll calculation, 5-role access control. Migrated from Google Sheets to a full web app. | Laravel · Tailwind · Leaflet · Chart.js |
-| **DADS Dashboard: Project Management ERP** | PO tracking & milestones, document submission with e-signature approval, Excel import/export, activity logs, web push & Telegram notifications, plus an Android app. | Laravel · Flutter · Tailwind · PhpSpreadsheet |
-| **DadsProc: Work-Order (SPK) System** | REST API + React SPA for the SPK lifecycle (pending → released → closed), K3 safety forms, PDF & Excel export. | Laravel Sanctum · React · TanStack Table |
-| **FWA ERP Tracking** | Permit, survey & implementation tracking with PO/invoice databases and real-time dashboards. | Laravel · Reverb (WebSocket) |
-| **Protanah: Property Listing Platform** | SEO-friendly property listings with sitemap, location hierarchy, and a React admin panel with rich-text editor and maps. | Laravel API · React · shadcn/ui · AG Grid |
-| **ODC Fiber Inventory** | Per-station ODC/ODP inventory with change history and preorders. | Laravel · Google Apps Script |
-| **Business Automation** | Scanner form that generates delivery-note PDFs to Google Drive; sales sample-request form with R&D rules. | Google Apps Script · Google Sheets |
+| **Sales Attendance & GPS Tracking System** | Selfie + GPS clock-in/out, live route tracking on a map, leave approvals, payroll calculation, 5-role access control. Migrated from a spreadsheet-based process to a full web app. | Laravel · Tailwind · Leaflet · Chart.js |
+| **Project Management & PO Tracking ERP (Web + Android)** | PO tracking & milestones, document submission with e-signature approval, Excel import/export, activity logs, web push & Telegram notifications, plus an Android app. | Laravel · Flutter · Tailwind · PhpSpreadsheet |
+| **Work-Order (SPK) Management System** | REST API + React SPA for the SPK lifecycle (pending → released → closed), K3 safety forms, PDF & Excel export. | Laravel Sanctum · React · TanStack Table |
+| **Telecom Project Tracking System** | Permit, survey & implementation tracking with PO/invoice databases and real-time dashboards. | Laravel · Reverb (WebSocket) |
+| **Property Listing Platform** | SEO-friendly property listings with sitemap, location hierarchy, and a React admin panel with rich-text editor and maps. | Laravel API · React · shadcn/ui · AG Grid |
+| **Fiber Network Inventory System** | Per-station ODC/ODP inventory with change history and preorders. | Laravel · Google Apps Script |
+| **Business Process Automation** | Scanner form that generates delivery-note PDFs to Google Drive; sales sample-request form with R&D rules. | Google Apps Script · Google Sheets |
 
 > Code is private, but I'm happy to walk through the architecture and features in an interview.
 
@@ -80,7 +80,6 @@ and Google Apps Script / Python automation that removes manual Excel work.
 ![Flutter](https://img.shields.io/badge/Flutter-0D0221?style=for-the-badge&logo=flutter&logoColor=00F0FF)
 ![Django](https://img.shields.io/badge/Django-0D0221?style=for-the-badge&logo=django&logoColor=00F0FF)
 ![Python](https://img.shields.io/badge/Python-0D0221?style=for-the-badge&logo=python&logoColor=F9F002)
-![OpenCV](https://img.shields.io/badge/OpenCV-0D0221?style=for-the-badge&logo=opencv&logoColor=00F0FF)
 ![Google Apps Script](https://img.shields.io/badge/Apps%20Script-0D0221?style=for-the-badge&logo=googleappsscript&logoColor=F9F002)
 ![MySQL](https://img.shields.io/badge/MySQL-0D0221?style=for-the-badge&logo=mysql&logoColor=00F0FF)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0D0221?style=for-the-badge&logo=postgresql&logoColor=00F0FF)
