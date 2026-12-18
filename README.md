@@ -10,7 +10,7 @@
 
 ### `>_ WHOAMI`
 
-Fullstack Developer at **PT Duta Anugrah Damai Sejahtera**, building the internal systems the business runs on:
+**Fullstack Developer** building the internal systems a business runs on:
 ERP dashboards, attendance & GPS tracking, document approval, and work-order management.
 I work end to end: database design, Laravel APIs, React/Blade frontends, a Flutter mobile app,
 and Google Apps Script / Python automation that removes manual Excel work.
@@ -42,7 +42,6 @@ and Google Apps Script / Python automation that removes manual Excel work.
 
 | Repository | Description |
 |---|---|
-| 🍎 [Segmentasi-Buah-Real-time-YOLO11-seg-KMeans](https://github.com/darkzraap/Segmentasi-Buah-Real-time-YOLO11-seg-KMeans) | Real-time fruit detection & instance segmentation (YOLO11-seg, fine-tuned on COCO) compared with K-Means clustering |
 | 📄 [excel-to-pdf-bulk-converter](https://github.com/darkzraap/excel-to-pdf-bulk-converter) | Python + Tkinter desktop tool that bulk-converts Excel files to PDF |
 | 🚨 [iot-alarm-control-panel](https://github.com/darkzraap/iot-alarm-control-panel) | Laravel control panel for an IoT alarm device, with alarm history |
 | 🛒 [parma-ecommerce](https://github.com/darkzraap/parma-ecommerce) | E-commerce app with catalog, cart, checkout, and admin panel |
